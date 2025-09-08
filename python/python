@@ -1,0 +1,28 @@
+#list
+student_Id1 = {
+    "Name" : "Seif",
+    "Arabic grade":97,
+    "English grade":95,
+    "Maths grade":92
+}
+grade1=97+92+95
+print(student_Id1)
+print("The Average is :",grade1/3)
+student_Id2 = {
+    "Name" : "Ali",
+    "Arabic grade":98,
+    "English grade":90,
+    "Maths grade":95
+}
+grade2=98+90+95
+print(student_Id2)
+print("The Average is :",grade2/3)
+student_Id3 = {
+    "Name" : "Ahmed",
+    "Arabic grade":93,
+    "English grade":96,
+    "Maths grade":94
+}
+grade3=93+96+94
+print("The Average is :",grade3/3)
+print(student_Id3)
